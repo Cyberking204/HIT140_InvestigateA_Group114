@@ -3,8 +3,8 @@ import pandas as pd
 #  CHECK DATASET 1
 
 ## Read Dataset1 and Dataset2
-d1 = pd.read_csv ("dataset1.csv")
-d2 = pd.read_csv ("dataset2.csv")
+d1 = pd.read_csv ("/content/drive/MyDrive/HIT140/dataset1.csv")
+d2 = pd.read_csv ("/content/drive/MyDrive/HIT140/dataset2.csv")
 
 ## Show Data
 print("dataset 1 -> row x column:", d1.shape)
@@ -90,4 +90,5 @@ weird_values = d2[d2["rat_minutes"] < 0]
 print(weird_values[["rat_minutes"]])
 
 ## Check weird value ("rat_arrival_number") (OK banget)
+
 print(d2["rat_arrival_number"].unique())
